@@ -13,7 +13,8 @@ try:
     from django.urls import include
     from django.urls import re_path as path
 except ImportError:
-    from django.conf.urls import url as path, include
+    from django.conf.urls import include
+    from django.conf.urls import url as path
 
 from .views import (
     LibraryCreateView,
